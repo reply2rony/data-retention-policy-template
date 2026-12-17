@@ -1,0 +1,9 @@
+data_category,example_records,sample_retention_period,owner,storage_location,review_cycle,disposal_method,legal_hold_applies
+Finance records,Sample invoices and payment vouchers,7 years (sample only),Finance lead,Accounting system / archive,Yearly,Secure deletion after approval,Yes
+HR records,Sample employee files,Duration of employment + 3 years (sample only),HR lead,HR system / locked archive,Yearly,"Shred paper, secure-delete files",Yes
+Customer support tickets,Sample helpdesk tickets,2 years (sample only),Support lead,Helpdesk system,Yearly,Delete from helpdesk and backups on cycle,Yes
+IT system logs,Sample server and access logs,1 year (sample only),IT lead,Log storage,Quarterly,Automatic rotation / deletion,Yes
+Email archives,Sample mailbox archives,3 years (sample only),IT lead,Mail archive,Yearly,Delete expired archives,Yes
+Backups,Sample backup snapshots,90 days (sample only),IT lead,Backup storage,Monthly,Expire / overwrite on schedule,Yes
+Marketing lists,Sample newsletter lists,Until unsubscribe (sample only),Marketing lead,Mailing tool,Quarterly,Remove unsubscribed contacts,No
+Draft documents,Sample working drafts,1 year (sample only),Document owner,Shared drive,Quarterly,Delete drafts,No
